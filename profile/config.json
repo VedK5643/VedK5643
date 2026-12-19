@@ -1,0 +1,171 @@
+{
+  "username": "VedK5643",
+  "name": "VEDAGYA",
+  "initials": "VG",
+  "role": "Data Science & Machine Learning student",
+  "location": "Jaipur, India · B.Tech CSE @ JECRC Foundation",
+  "tagline": "Open to Data Science / ML roles and collaboration",
+  "avatar": {
+    "file": "profile/avatar.jpg"
+  },
+  "about": [
+    {
+      "msg": "feat: building ML portfolio projects",
+      "date": "now"
+    },
+    {
+      "msg": "learn: neural networks, generative AI and RAG",
+      "date": "this week"
+    },
+    {
+      "msg": "ship: IssueMatch, Thermal Trace and Flight Delay Intelligence System",
+      "date": "recently"
+    },
+    {
+      "msg": "init: B.Tech CSE at JECRC Foundation, Jaipur",
+      "date": "day 1"
+    }
+  ],
+  "stack": [
+    {
+      "name": "Python",
+      "icon": "siPython"
+    },
+    {
+      "name": "C++",
+      "icon": "siCplusplus"
+    },
+    {
+      "name": "MySQL",
+      "icon": "siMysql"
+    },
+    {
+      "name": "PostgreSQL",
+      "icon": "siPostgresql"
+    },
+    {
+      "name": "Git",
+      "icon": "siGit"
+    },
+    {
+      "name": "GitHub",
+      "icon": "siGithub"
+    },
+    {
+      "name": "VS Code",
+      "icon": "siVisualstudiocode",
+      "line": "code"
+    },
+    {
+      "name": "Jupyter",
+      "icon": "siJupyter"
+    },
+    {
+      "name": "scikit-learn",
+      "icon": "siScikitlearn"
+    },
+    {
+      "name": "pandas",
+      "icon": "siPandas"
+    },
+    {
+      "name": "NumPy",
+      "icon": "siNumpy"
+    },
+    {
+      "name": "Matplotlib",
+      "icon": "siMatplotlib",
+      "line": "chart"
+    },
+    {
+      "name": "Streamlit",
+      "icon": "siStreamlit"
+    },
+    {
+      "name": "XGBoost",
+      "icon": "siXgboost",
+      "line": "xgboost"
+    },
+    {
+      "name": "SHAP",
+      "line": "shap"
+    },
+    {
+      "name": "LeetCode",
+      "icon": "siLeetcode"
+    }
+  ],
+  "projects": [
+    {
+      "title": "Flight Delay Intelligence",
+      "url": "https://github.com/VedK5643/flight-delay-intelligence-system",
+      "desc": "ML platform on 2.9M+ flights that decodes delay patterns and predicts on-time performance.",
+      "lang": "Python",
+      "tags": [
+        "Scikit-learn",
+        "XGBoost",
+        "SHAP"
+      ]
+    },
+    {
+      "title": "DSA-CPP",
+      "url": "https://github.com/VedK5643/DSA-CPP",
+      "desc": "Data Structures & Algorithms in C++ with clear, beginner-friendly solutions.",
+      "lang": "C++",
+      "tags": [
+        "C++",
+        "DSA"
+      ]
+    },
+    {
+      "title": "IssueMatch",
+      "url": "https://github.com/VedK5643/IssueMatch",
+      "desc": "Ranks open GitHub issues by how closely they match your skills.",
+      "lang": "Python",
+      "tags": [
+        "TF-IDF",
+        "Cosine similarity"
+      ]
+    },
+    {
+      "title": "SQL Job Market Analysis",
+      "url": "https://github.com/VedK5643/sql_job_market_analysis",
+      "desc": "Data jobs market in PostgreSQL: top paying roles, in-demand skills, hiring trends.",
+      "lang": "SQL",
+      "tags": [
+        "PostgreSQL",
+        "SQL"
+      ]
+    }
+  ],
+  "links": [
+    {
+      "label": "LinkedIn",
+      "sub": "vedagya-gupta",
+      "url": "https://www.linkedin.com/in/vedagya-gupta/",
+      "icon": "siLinkedin",
+      "line": "linkedin"
+    },
+    {
+      "label": "Email",
+      "sub": "vedagyagupta@gmail.com",
+      "url": "mailto:vedagyagupta@gmail.com",
+      "icon": "siGmail",
+      "line": "mail"
+    },
+    {
+      "label": "Portfolio",
+      "sub": "portfolio-one-cyan-75",
+      "url": "https://portfolio-one-cyan-75.vercel.app",
+      "icon": "siVercel",
+      "line": "link"
+    },
+    {
+      "label": "LeetCode",
+      "sub": "Vedagya_Gupta",
+      "url": "https://leetcode.com/u/Vedagya_Gupta/",
+      "icon": "siLeetcode",
+      "line": "generic"
+    }
+  ]
+}
